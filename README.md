@@ -14,6 +14,10 @@ for the interface. Install the dependencies once:
 install.packages(c("cluster", "shiny", "bslib"))
 ```
 
+## Example
+
+![image info](./screenshots/Capture.png)
+
 ## Input
 
 The default file is `Clustering/input/rfm_input.csv`. It must contain one row
