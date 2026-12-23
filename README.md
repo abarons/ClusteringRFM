@@ -16,7 +16,7 @@ install.packages(c("cluster", "shiny", "bslib"))
 
 ## Example
 
-![image info](./screenshots/Capture.png)
+![image info](./screenshots/Capture.PNG)
 
 ## Input
 
